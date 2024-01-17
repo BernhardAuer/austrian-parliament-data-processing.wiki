@@ -1,0 +1,1 @@
+[austrianParliamentaryDataScraping.speechesMetaData-withSpeeches.zip](https://github.com/BernhardAuer/austrian-parliament-data-processing/files/13969534/austrianParliamentaryDataScraping.speechesMetaData-withSpeeches.zip)
